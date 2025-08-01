@@ -1,3 +1,4 @@
 from django.contrib import admin
+from .models import CaseDetail
 
-# Register your models here.
+admin.site.register(CaseDetail)
